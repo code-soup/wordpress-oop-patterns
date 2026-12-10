@@ -11,7 +11,7 @@ metadata:
 
 # WordPress OOP Patterns by Carl Alexander
 
-Curated Carl Alexander articles for WordPress OOP architecture. Install via [Skillshare](SKILLSHARE.md) or clone [code-soup/wordpress-oop-patterns](https://github.com/code-soup/wordpress-oop-patterns).
+Curated Carl Alexander articles for WordPress OOP architecture. Install via [Skillshare](SKILLSHARE.md) or clone [code-soup/wordpress-oop-patterns](https://github.com/code-soup/wordpress-oop-patterns). PHP hub and related skills: [code-soup/mad-skills](https://github.com/code-soup/mad-skills) skill `php-coding`.
 
 ## Location
 

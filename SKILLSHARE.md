@@ -50,4 +50,8 @@ In the Skillshare web UI, add the remote:
 
 `https://github.com/code-soup/wordpress-oop-patterns`
 
-This repo is a **single-skill root** (same layout as [vendor-scoping-wordpress-plugins](https://github.com/code-soup/vendor-scoping-wordpress-plugins)): `SKILL.md` lives at the repository root.
+This repo is a **single-skill root**: `SKILL.md` lives at the repository root.
+
+Companion PHP skills (hub, haPHPiness, Refactoring.Guru, vendor-scoping): [code-soup/mad-skills](https://github.com/code-soup/mad-skills) — `skillshare install github.com/code-soup/mad-skills/skills --track`
+
+Local workspace index: `~/www/codesoup/projects/skills/README.md`

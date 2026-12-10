@@ -13,12 +13,17 @@ Helps agents and developers when:
 
 The skill ships **68 per-article reference files** (scraped from carlalexander.ca) plus composite templates in `references/implementation-patterns.md`.
 
+## Related bundle
+
+PHP hub and companion skills live in **[code-soup/mad-skills](https://github.com/code-soup/mad-skills)** (`php-coding`, haPHPiness, Refactoring.Guru, vendor-scoping). Local clone: `~/www/codesoup/projects/mad-skills`.
+
 ## Installation
 
 ### Skillshare (recommended)
 
 ```bash
-skillshare install github.com/code-soup/wordpress-oop-patterns --track
+skillshare install github.com/code-soup/mad-skills/skills --track          # PHP hub + mirrors + vendor-scoping
+skillshare install github.com/code-soup/wordpress-oop-patterns --track    # this skill
 skillshare sync
 ```
 
